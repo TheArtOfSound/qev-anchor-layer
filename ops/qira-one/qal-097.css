@@ -1,0 +1,32 @@
+/* QIRA ONE 097: compact, task-first QAL verification surfaces */
+.qa-hero .qa-microcopy{color:#b4c6c2!important;font-size:12px!important;line-height:1.5!important}
+.qa97-home-links{display:flex;flex-wrap:wrap;gap:8px 18px;margin:14px 0 0}.qa97-home-links a{display:inline-flex;align-items:center;min-height:44px;color:#d9ff71!important;font:650 13px/1.5 system-ui;text-underline-offset:4px}
+.qa97-home-links a:focus-visible{outline:2px solid #d9ff71;outline-offset:3px}
+body.qa97-verify .qa-interior-hero{padding-top:clamp(20px,3vw,42px)!important;padding-bottom:clamp(18px,2.5vw,32px)!important}
+body.qa97-verify .qa-interior-hero h1{margin-bottom:10px!important}
+body.qa97-verify .qa-interior-nav{margin-bottom:12px!important;padding-block:8px!important}
+body.qa97-verify .qa-interior-nav a{min-height:44px}
+body.qa97-verify .qa-interior-hero .qa-interior-lede{max-width:54ch}
+body.qa97-verify .qa-interior-actions{margin-top:14px!important}
+body.qa97-verify .wrap>.warn{margin:10px 0!important;padding:12px 14px!important;font-size:13px!important;line-height:1.5!important}
+.qa97-instructions{border-block:1px solid #b9cec2;margin:12px 0!important;padding:4px 0}
+.qa97-instructions summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:#234c45;font-weight:750;gap:12px}
+.qa97-instructions summary::after{content:"+";margin-left:auto}.qa97-instructions[open] summary::after{content:"−"}
+body.qa97-verify .qa97-instructions .steps{margin:4px 0 12px!important}
+body.qa97-verify #drop{margin:12px 0!important;padding:clamp(16px,3vw,30px)!important;text-align:left!important;border:1px solid #82a79a!important;border-left:4px solid #22645e!important;background:#fff!important}
+.qa97-file-label{display:block;color:#183e39!important;font-size:18px!important;font-weight:750}
+.qa97-file-label input[type=file]{display:block!important;width:100%;min-height:48px;margin:12px 0 0!important;font-size:14px!important;cursor:pointer;max-width:100%}
+.qa97-file-label input[type=file]::file-selector-button{background:#1b554a;color:#fff;border:0;padding:10px 14px;min-height:38px;cursor:pointer;font-weight:700;margin-right:10px}
+.qa97-file-note{font:400 13px/1.5 system-ui;color:#526a62;margin:8px 0!important}
+body.qa97-verify #demoBtn,body.qa97-verify #verifyBtn{min-height:48px}
+body.qa97-verify #results{border-left:4px solid #22645e!important}
+body.qa97-verify #raw{overflow:auto;max-width:100%}
+.qa97-status-pair{display:grid;grid-template-columns:1fr 1fr;border:1px solid #b9cec2;background:#e7eee3;margin:16px 0;padding:0}
+.qa97-status-pair>div{padding:12px;min-width:0}.qa97-status-pair>div+div{border-left:1px solid #b9cec2}
+.qa97-status-pair strong{display:block;font-size:13px;color:#183e39}.qa97-status-pair p{font:400 12px/1.5 system-ui;color:#526a62;margin:5px 0 0}
+body.qa97-evidence .qa-interior-hero{padding-block:clamp(22px,3vw,48px)!important}
+body.qa97-evidence .qa-interior-nav{margin-bottom:16px!important}
+.qa97-evidence-key{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-block:1px solid #b9cec2;margin:16px 0 20px}
+.qa97-evidence-key>div{padding:16px 12px;border-right:1px solid #b9cec2}.qa97-evidence-key>div:last-child{border-right:0}
+.qa97-evidence-key b{display:block;font-size:16px;color:#183e39}.qa97-evidence-key span{font:600 11px/1.5 ui-monospace,monospace;color:#386454}.qa97-evidence-key p{font:400 13px/1.5 system-ui;color:#526a62;margin:6px 0 0}
+@media(max-width:760px){.qa-hero .qa-hero-copy .qa-intro-copy{font-size:15px!important;line-height:1.55!important}.qa-hero .qa-cta-group{margin-top:14px!important}.qa97-home-links{margin-top:6px}.qa97-home-links a{min-height:40px}.qa-hero .qa-microcopy{margin-top:8px!important}body.qa97-verify .qa-interior-hero .qa-interior-eyebrow{margin-bottom:8px!important}body.qa97-verify .qa-interior-hero .crumb{margin-bottom:8px!important}body.qa97-verify .qa-interior-hero .lede{font-size:15px!important}body.qa97-verify .qa-interior-actions{gap:8px!important}.qa97-evidence-key{grid-template-columns:1fr}.qa97-evidence-key>div{border-right:0;border-bottom:1px solid #b9cec2;padding:12px 0}.qa97-evidence-key>div:last-child{border-bottom:0}}
