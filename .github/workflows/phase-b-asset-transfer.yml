@@ -1,0 +1,54 @@
+name: Phase B verified asset transfer
+on:
+  push:
+    branches: [veyr/qal-phase-b-build-4999eab2]
+    paths: ['.github/workflows/phase-b-asset-transfer.yml']
+permissions:
+  contents: write
+  actions: read
+jobs:
+  package:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: veyr/qal-phase-b-build-4999eab2
+      - uses: actions/download-artifact@v4
+        with:
+          name: qal-site-4999eab2
+          run-id: 48741105483
+          github-token: ${{ github.token }}
+          path: /tmp/qal-artifact
+      - name: Package only public built files for verified transfer
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import hashlib, json, pathlib, base64
+          root=pathlib.Path('/tmp/qal-artifact')
+          manifest=next(root.rglob('site-sha256.txt'))
+          source=next(root.rglob('source-sha.txt'))
+          assert source.read_text().strip()=='4999eab2388ec1984825c365b98126c788d56b89'
+          site=next(p.parent for p in root.rglob('worker.js') if (p.parent/'verify/vendor/solana-web3.min.js').exists())
+          expected=dict((name.removeprefix('./'),h) for h,name in (line.split(maxsplit=1) for line in manifest.read_text().splitlines()))
+          files=['index.html','verify/index.html','evidence/devnet/index.html','studio/index.html','studio/new/index.html','studio/c/index.html','learn/index.html','docs/index.html','security/index.html','memecoins/index.html','devs/index.html','fund/index.html','evidence/devnet/vault.json','evidence/devnet/proof.json','evidence/devnet/anchor-receipt.json','evidence/devnet/demo-receipt.json','assets/hero-3d.js','assets/play.js','assets/proof.js','assets/site.css','assets/site.js','assets/studio.js','assets/vendor/three.module.min.js','verify/vendor/solana-web3.min.js','verify/verifier.js','favicon.svg','og.png','worker.js']
+          out=pathlib.Path('phase-b-transfer'); out.mkdir(exist_ok=True)
+          records=[]
+          for i,name in enumerate(files):
+              data=(site/name).read_bytes()
+              digest=hashlib.sha256(data).hexdigest()
+              assert digest==expected[name],name
+              keys=[]
+              for j,offset in enumerate(range(0,len(data),90000)):
+                  key=f'{i:02d}-{j:02d}.b64'
+                  (out/key).write_text(base64.b64encode(data[offset:offset+90000]).decode('ascii'))
+                  keys.append(key)
+              records.append({'path':name,'sha256':digest,'bytes':len(data),'chunks':keys})
+          (out/'manifest.json').write_text(json.dumps({'source':source.read_text().strip(),'artifact_id':16498896950,'files':records},indent=2))
+          print('Verified',len(records),'files and',sum(x['bytes'] for x in records),'bytes')
+          PY
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add phase-b-transfer
+          git commit -m 'Transfer hash-verified public Phase B build artifact'
+          git push origin HEAD:refs/heads/veyr/qal-phase-b-build-4999eab2
