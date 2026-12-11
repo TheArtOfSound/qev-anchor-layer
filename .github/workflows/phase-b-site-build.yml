@@ -1,0 +1,45 @@
+name: Phase B exact-source site build
+on:
+  push:
+    branches: [veyr/qal-phase-b-build-4999eab2]
+permissions:
+  contents: read
+jobs:
+  site-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: 4999eab2388ec1984825c365b98126c788d56b89
+          persist-credentials: false
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Clean lockfile install
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = 4999eab2388ec1984825c365b98126c788d56b89
+          test "$(pnpm --version)" = 9.15.4
+          pnpm install --frozen-lockfile
+      - name: Build site only
+        run: pnpm --filter @qira/qal-site build
+      - name: Verify artifact manifest
+        run: |
+          set -euo pipefail
+          git rev-parse HEAD > /tmp/source-sha.txt
+          cd apps/site
+          test -s verify/verifier.js
+          test -s verify/vendor/solana-web3.min.js
+          find . -type f -not -path './node_modules/*' -print0 | sort -z | xargs -0 sha256sum > /tmp/site-sha256.txt
+          cat /tmp/source-sha.txt /tmp/site-sha256.txt
+      - uses: actions/upload-artifact@v4
+        with:
+          name: qal-site-4999eab2
+          path: |
+            apps/site/
+            !apps/site/node_modules/
+            /tmp/source-sha.txt
+            /tmp/site-sha256.txt
+          retention-days: 3
