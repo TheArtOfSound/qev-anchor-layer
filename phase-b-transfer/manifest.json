@@ -1,0 +1,245 @@
+{
+  "source": "4999eab2388ec1984825c365b98126c788d56b89",
+  "artifact_id": 16498896950,
+  "files": [
+    {
+      "path": "index.html",
+      "sha256": "c5a915cb2d760ec9047aaddc40adcc513c2c891bd4a615f7a41713e15d7a267c",
+      "bytes": 12293,
+      "chunks": [
+        "00-00.b64"
+      ]
+    },
+    {
+      "path": "verify/index.html",
+      "sha256": "a994db6da3c44668d7df4ac034c1d0130c3f87ce829e1a8fc663c5b23f4fecfd",
+      "bytes": 5878,
+      "chunks": [
+        "01-00.b64"
+      ]
+    },
+    {
+      "path": "evidence/devnet/index.html",
+      "sha256": "9c68c0d3174e2ab019b38b9cec0f06d85c1ea6269d13748c06a7afd84500eeaf",
+      "bytes": 9819,
+      "chunks": [
+        "02-00.b64"
+      ]
+    },
+    {
+      "path": "studio/index.html",
+      "sha256": "9b3fbd2e7c78edaaf9662b5cbd6915a7d997e0f7f2be24d7dd04cea2c5b65001",
+      "bytes": 4361,
+      "chunks": [
+        "03-00.b64"
+      ]
+    },
+    {
+      "path": "studio/new/index.html",
+      "sha256": "5797be77fe33bb914763b5eb4a70a2e95cc8f509a892b6cb39efafc9d5ad1897",
+      "bytes": 6858,
+      "chunks": [
+        "04-00.b64"
+      ]
+    },
+    {
+      "path": "studio/c/index.html",
+      "sha256": "4602efacf58ec41b60991dcb360843df7b90330869b2c9fa8e790984809c5de2",
+      "bytes": 6181,
+      "chunks": [
+        "05-00.b64"
+      ]
+    },
+    {
+      "path": "learn/index.html",
+      "sha256": "8e4e273d83632bff2d76ac7f65bf0b41fee1b5bb0a9f704772756634444aad87",
+      "bytes": 4015,
+      "chunks": [
+        "06-00.b64"
+      ]
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "d6c967596a4855bb1403ddeb832d36da30deee96c95ddb15ed7e16738d74bbea",
+      "bytes": 4344,
+      "chunks": [
+        "07-00.b64"
+      ]
+    },
+    {
+      "path": "security/index.html",
+      "sha256": "3db59c83a0504e757aefd9866524cebc61b58d6e82d5c7e845d7e45ace81e76c",
+      "bytes": 3491,
+      "chunks": [
+        "08-00.b64"
+      ]
+    },
+    {
+      "path": "memecoins/index.html",
+      "sha256": "4b1166beee9097058b4dea00369d2fb29daaec0a4f0c73309c4613dcf33ef153",
+      "bytes": 8158,
+      "chunks": [
+        "09-00.b64"
+      ]
+    },
+    {
+      "path": "devs/index.html",
+      "sha256": "2f017832199c1ffa83a6f3f84b4382a4218ffca89890fbbd44d3eb78027b4a6e",
+      "bytes": 5406,
+      "chunks": [
+        "10-00.b64"
+      ]
+    },
+    {
+      "path": "fund/index.html",
+      "sha256": "b4e7333efda1237cd479296973366431f951f65c1ee499e049e82a40cc8e6ac4",
+      "bytes": 5524,
+      "chunks": [
+        "11-00.b64"
+      ]
+    },
+    {
+      "path": "evidence/devnet/vault.json",
+      "sha256": "35516f8b574e7f5c611394d8b7d575ec811987b7d1bef48820e31393e315f436",
+      "bytes": 803,
+      "chunks": [
+        "12-00.b64"
+      ]
+    },
+    {
+      "path": "evidence/devnet/proof.json",
+      "sha256": "036e260663d19396b13933aca430e19fc8c16ff2bd9dd577b5189d0a0ddb9711",
+      "bytes": 5857,
+      "chunks": [
+        "13-00.b64"
+      ]
+    },
+    {
+      "path": "evidence/devnet/anchor-receipt.json",
+      "sha256": "575547fa233f0906321875e41e55a09fa9ab36539542d9a2e584676e23d986ae",
+      "bytes": 898,
+      "chunks": [
+        "14-00.b64"
+      ]
+    },
+    {
+      "path": "evidence/devnet/demo-receipt.json",
+      "sha256": "b74201066c1026381e5fc4081b0616d06be3571684f5bb11d23599e93d47410b",
+      "bytes": 899,
+      "chunks": [
+        "15-00.b64"
+      ]
+    },
+    {
+      "path": "assets/hero-3d.js",
+      "sha256": "d384ff481becfa78de88304b1d186a98b6f37b068a544529317cd5319c17cb25",
+      "bytes": 30924,
+      "chunks": [
+        "16-00.b64"
+      ]
+    },
+    {
+      "path": "assets/play.js",
+      "sha256": "bd11ee931bc3e8f33e28404a11c5959ebc053eb6fa95081dbcb0a58fc5aa699a",
+      "bytes": 24070,
+      "chunks": [
+        "17-00.b64"
+      ]
+    },
+    {
+      "path": "assets/proof.js",
+      "sha256": "1051d359ac67b18743258831afd0b7f575cfbf5a777cd965ee6ff1cc4c449916",
+      "bytes": 11223,
+      "chunks": [
+        "18-00.b64"
+      ]
+    },
+    {
+      "path": "assets/site.css",
+      "sha256": "b47a69fc011297353836684cdff76d4df933a0975e1445629f3cad5c85e1f357",
+      "bytes": 48346,
+      "chunks": [
+        "19-00.b64"
+      ]
+    },
+    {
+      "path": "assets/site.js",
+      "sha256": "ad10305b6c53562c95811a4d193a79545580cd6c32590689c2d5384c878f56b9",
+      "bytes": 9795,
+      "chunks": [
+        "20-00.b64"
+      ]
+    },
+    {
+      "path": "assets/studio.js",
+      "sha256": "bea81f072cc69b350c7a01a8f94545287b7b73056c4f54c54c0a7d6c49962055",
+      "bytes": 29700,
+      "chunks": [
+        "21-00.b64"
+      ]
+    },
+    {
+      "path": "assets/vendor/three.module.min.js",
+      "sha256": "08fd7545d13d2c7fb65ab691530a802dafefd638596501854f267d0fb13c39e7",
+      "bytes": 691648,
+      "chunks": [
+        "22-00.b64",
+        "22-01.b64",
+        "22-02.b64",
+        "22-03.b64",
+        "22-04.b64",
+        "22-05.b64",
+        "22-06.b64",
+        "22-07.b64"
+      ]
+    },
+    {
+      "path": "verify/vendor/solana-web3.min.js",
+      "sha256": "09cdbea951b2ed0e11bcbe3aeb1ee9f035f9fb51ed212aca645475ae82688cc3",
+      "bytes": 463860,
+      "chunks": [
+        "23-00.b64",
+        "23-01.b64",
+        "23-02.b64",
+        "23-03.b64",
+        "23-04.b64",
+        "23-05.b64"
+      ]
+    },
+    {
+      "path": "verify/verifier.js",
+      "sha256": "86e41c77a0fd5848e9b65cadb74af5baacea5fef5c87537036cc66d7ee9651b0",
+      "bytes": 14363,
+      "chunks": [
+        "24-00.b64"
+      ]
+    },
+    {
+      "path": "favicon.svg",
+      "sha256": "61173b58bf116af2a5ff7645c872f6454f7852b10cc4cd4308f43a624fcb3d53",
+      "bytes": 318,
+      "chunks": [
+        "25-00.b64"
+      ]
+    },
+    {
+      "path": "og.png",
+      "sha256": "3ba69d0bb779b30cd01a28a2c84719854c6f216ef1b069e7e3d03ef00ff90866",
+      "bytes": 346528,
+      "chunks": [
+        "26-00.b64",
+        "26-01.b64",
+        "26-02.b64",
+        "26-03.b64"
+      ]
+    },
+    {
+      "path": "worker.js",
+      "sha256": "b2489f8406106950da8d2c848ef8f2f542acfd715d69d4d67430536651edbee9",
+      "bytes": 14181,
+      "chunks": [
+        "27-00.b64"
+      ]
+    }
+  ]
+}
